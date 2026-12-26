@@ -4,6 +4,6 @@
   "iconUrl": "https://i.ibb.co/q3YkdNRv/asm0d3usx.png",
   "manifestVersion": 1,
   "pluginLists": [
-    "https://raw.githubusercontent.com/ic-wan/cloudstream_repo/refs/heads/main/plugins.json"
+    "https://raw.githubusercontent.com/oetechvip/NontonID/refs/heads/main/plugins.json"
   ]
 }
