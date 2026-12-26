@@ -2428,6 +2428,27 @@
     "name": "LK21"
   },
   {
+    "iconUrl": "https://raw.githubusercontent.com/phisher98/TVVVV/refs/heads/main/Icons/moviebox.png",
+    "fileHash": "sha256-5b773f860478ee8ba0fc0b5e704ee5ed81afdd9d3aa12cc6c7092afc8deb46c1",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
+    "fileSize": 157871,
+    "status": 1,
+    "language": "id",
+    "authors": [
+      "NivinCNC,Phisher98"
+    ],
+    "tvTypes": [
+      "Anime",
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 5,
+    "internalName": "MovieBox",
+    "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/MovieBoxProvider.cs3",
+    "name": "MovieBoxKuy"
+  },
+  {
     "iconUrl": "https://www.google.com/s2/favicons?domain=https://themoviebox.org&sz=%size%",
     "fileHash": "sha256-ec550df106377823ef3a35a44a1b2cdd827e3b881b9c795ffe44904b9b5bfe15",
     "apiVersion": 1,
